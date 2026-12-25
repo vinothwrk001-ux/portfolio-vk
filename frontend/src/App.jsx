@@ -3,7 +3,6 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { useTheme } from './hooks/useTheme';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
-import { WelcomeIntro } from './components/motion/WelcomeIntro';
 import HomePage from './pages/HomePage';
 
 const ProjectCaseStudyPage = lazy(() => import('./pages/ProjectCaseStudyPage'));
@@ -14,7 +13,6 @@ export function App() {
   return (
     <BrowserRouter>
       <div className="min-h-screen flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)]">
-        <WelcomeIntro />
         <Navbar theme={theme} toggleTheme={toggleTheme} />
 
         <div className="flex-1">
