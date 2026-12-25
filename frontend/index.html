@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinoth Kumar S | Portfolio</title>
+    <meta
+      name="description"
+      content="Explore the professional portfolio of Vinoth Kumar S, a Computer Science graduate with practical skills in full-stack development, IT support, TCP/IP networking, Linux systems, business intelligence, and process automation."
+    />
+    <meta name="author" content="Vinoth Kumar S" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="canonical" href="https://vinothkumar.dev/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vinoth Kumar S | Full Stack Developer &amp; Computer Science Graduate" />
+    <meta
+      property="og:description"
+      content="Portfolio of Vinoth Kumar S — Full Stack Development, Business Intelligence, Process Automation, and IT Systems."
+    />
+    <meta property="og:url" content="https://vinothkumar.dev/" />
+    <meta property="og:image" content="/og-image.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vinoth Kumar S | Full Stack Developer &amp; Computer Science Graduate" />
+    <meta
+      name="twitter:description"
+      content="Full Stack Developer &amp; Computer Science Graduate from Coimbatore, India. React.js, Node.js, MySQL, MongoDB, Power BI, UiPath RPA, and Linux."
+    />
+    <meta name="twitter:image" content="/og-image.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="/icons/vk-mark.svg" />
+    <link rel="preload" as="image" href="/images/vinoth-portrait.jpg" />
+
+    <!-- Google Fonts: Inter, Poppins, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data: Person & ProfilePage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Vinoth Kumar S",
+          "jobTitle": "Full Stack Developer & Computer Science Graduate",
+          "description": "Computer Science graduate with hands-on experience in full-stack web development, business intelligence, process automation, and application deployment.",
+          "email": "mailto:vinothkumarsubramanik@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Coimbatore",
+            "addressRegion": "Tamil Nadu",
+            "addressCountry": "IN"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Sri Ramakrishna College of Arts & Science"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/vinoth-kumar-s-73697b3a7"
+          ],
+          "knowsAbout": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "MySQL",
+            "Python",
+            "Power BI",
+            "UiPath RPA",
+            "Linux",
+            "TCP/IP",
+            "REST APIs"
+          ]
+        }
+      }
+    </script>
+
+    <!-- Prevent theme flash: default to warm editorial light mode (#EBE9E1) -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('vk-theme');
+          var theme = stored || 'light';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.classList.toggle('light', theme === 'light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
